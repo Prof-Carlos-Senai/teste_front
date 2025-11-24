@@ -32,7 +32,7 @@ btnCadastro.addEventListener('click', function (e) {
         senha: senha
     }
 
-    fetch("http://localhost:3000/usuario", {
+    fetch("https://ecom6tab-production.up.railway.app/usuario", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(valores)
