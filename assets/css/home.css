@@ -1,0 +1,91 @@
+/* Container do menu no topo */
+.menu-superior {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 0.9rem 1.25rem;
+    /* fundo translúcido que combina com o visual das cards */
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px rgba(13, 30, 60, 0.08);
+    /* deixa o menu por cima do conteúdo */
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+/* nome do usuário (primeiro item, não é link) */
+.menu-superior .nome-usuario {
+    font-weight: 700;
+    font-size: 1.05rem; /* aprox 21px com base 1.25rem = 20px */
+    color: #ffffff;
+    margin-right: 0.5rem;
+}
+
+/* espaco entre nome e os links; cria flex que empurra os links para a direita central/topo */
+.menu-superior .menu-direitos {
+    display: flex;
+    gap: 1.25rem;
+    margin-left: auto; /* empurra para a direita mantendo o nome à esquerda */
+    align-items: center;
+}
+
+/* Links do menu */
+.menu-superior a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.32rem 0.45rem;
+    border-radius: 6px;
+}
+
+/* Hover sutil (mantendo cor branca) */
+.menu-superior a:hover {
+    background: rgba(255, 255, 255, 0.06);
+    text-decoration: none;
+}
+
+/* Conteúdo principal com recuo para não ficar por baixo do menu */
+.conteudo {
+    padding: 2rem 1.25rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Títulos do conteúdo */
+.conteudo h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+    color: #ffffff;
+}
+
+/* Mensagens */
+#msg {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #fff;
+}
+
+/* Responsividade: compacta o gap e o tamanho das fontes em telas pequenas */
+@media (max-width: 520px) {
+    .menu-superior {
+        gap: 1rem;
+        padding: 0.7rem 0.9rem;
+    }
+
+    .menu-superior .nome-usuario {
+        font-size: 1rem;
+    }
+
+    .menu-superior .menu-direitos a {
+        font-size: 0.95rem;
+        padding: 0.25rem 0.35rem;
+    }
+
+    .conteudo {
+        padding: 1rem;
+    }
+}

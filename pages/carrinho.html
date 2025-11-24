@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrinho de Compras</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/carrinho.css">
+
+    <!-- JS -->
+    <script src="../assets/js/pages/carrinho.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <nav class="menu-superior">
+
+        <!-- Nome -->
+        <span id="nomeUsuario"></span>
+
+        <!-- Links -->
+        <a href="./loja.html">Home</a>
+        <a href="./carrinho.html">Carrinho</a>
+        <a href="#" id="btnLogout">Sair</a>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <h2>Resumo do Carrinho</h2>
+
+        <div id="area-carrinho"></div>
+
+        <p id="total">Total: R$ 0,00</p>
+
+        <div class="botoes">
+            <button id="btn-finalizar">Finalizar Compra</button>
+            <button id="btn-limpar">Esvaziar Carrinho</button>
+            <button id="btn-voltar">Voltar à Loja</button>
+        </div>
+    </main>
+
+</body>
+
+</html>

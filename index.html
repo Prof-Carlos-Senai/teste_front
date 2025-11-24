@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Ecommerce</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="./assets/css/global.css">
+
+    <!-- CSS ESPECÍFICO -->
+    <link rel="stylesheet" href="./assets/css/login.css">
+
+    <!-- JS DA PÁGINA -->
+    <script src="./assets/js/pages/login.js" defer></script>
+</head>
+
+<body class="inter">
+
+    <!-- Ícone do menu mobile -->
+    <div class="icone-menu-hamburguer">
+        &#9776;
+    </div>
+
+    <!-- TÍTULO DO SITE -->
+    <h1 class="titulo-site">Ecommerce Estilo Urbano</h1>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <main class="container-login">
+
+        <h2 class="titulo-principal">Bem-vindo</h2>
+        <p class="subtitulo">Acesse sua conta</p>
+
+        <form class="formulario-login" id="form-login">
+            <input 
+                type="email" 
+                id="email"  
+                placeholder="E-mail" 
+                required 
+                class="campo-entrada" 
+            > 
+            <input 
+            type="password" 
+            id="senha" 
+            placeholder="Senha" 
+            required 
+            class="campo-entrada" 
+            > 
+            <button 
+                type="submit"
+                class="botao-login"
+                id="btnEntrar"
+            > Login
+            </button> 
+        </form>
+
+        <a href="./pages/cadastro.html" class="link-criar-conta">
+            Criar nova conta
+        </a>
+        <br>
+        <div id="res"></div>
+
+    </main>
+
+</body>
+
+</html>

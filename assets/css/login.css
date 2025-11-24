@@ -1,0 +1,122 @@
+/* login.css
+   Estilos específicos da tela de login
+*/
+
+/* Ícone hamburguer (aparece só em mobile) */
+.icone-menu-hamburguer {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 1.6rem;
+    cursor: pointer;
+    display: none;
+    z-index: 30;
+}
+
+/* Título do site (fora do card) */
+.titulo-site {
+    text-align: center;
+    margin-top: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.6rem; /* 1.6 * 20px = 32px (aprox) */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Container do card de login */
+.container-login {
+    width: 90%;
+    max-width: 420px;
+    margin: 0.75rem auto 2rem auto; /* centraliza e dá espaço inferior */
+    padding: 1.5rem;
+    background: rgba(255,255,255,0.06);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(13, 30, 60, 0.18);
+}
+
+/* Cabeçalho do card */
+.titulo-principal {
+    font-size: 1.25rem; /* ~25px */
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.subtitulo {
+    font-size: 1rem;
+    opacity: 0.92;
+    margin-bottom: 1rem;
+}
+
+/* Formulário: usa as classes globais .campo-entrada e .botao-preto */
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.formulario-login input{
+    text-align: center;
+}
+
+/* Botão de login específico (aplica classe global botao-preto) */
+.botao-login {
+    /* estende .botao-preto - repetir para garantir especificidade */
+    width: 100%;
+    padding: 0.75rem;
+    background: #000;
+    color: #fff;
+    border-radius: 0.375rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+/* Link cadastro */
+.link-criar-conta {
+    margin-top: 0.75rem;
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* RESPONSIVIDADE */
+
+/* Mobile – iPhone 12 / telas pequenas */
+@media (max-width: 420px) {
+    .icone-menu-hamburguer {
+        display: block;
+    }
+
+    .titulo-site {
+        margin-top: 3.5rem;
+        font-size: 1.35rem;
+    }
+
+    .container-login {
+        padding: 1.25rem;
+        margin-top: 1rem;
+    }
+}
+
+/* Telas médias ~800x600 */
+@media (min-width: 768px) and (max-width: 1100px) {
+    .container-login {
+        max-width: 480px;
+        padding: 1.75rem;
+    }
+}
+
+/* Telas grandes */
+@media (min-width: 1200px) {
+    .container-login {
+        max-width: 520px;
+        padding: 2rem;
+    }
+}
